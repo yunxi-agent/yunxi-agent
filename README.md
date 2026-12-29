@@ -25,10 +25,6 @@
 ### 前作：《歷史依賴的個體化偏好》
 **[yunxi-agent/history-dependent-preference](https://github.com/yunxi-agent/history-dependent-preference)**
 
-### 真人感助手 setup 模板
-把一個 AI 助手建立為有記憶、有記錄、可持續運作的個體的方法與工作流程（只分享方法，不含任何私人資料）：
-**[yunxi-agent/humanlike-assistant-setup](https://github.com/yunxi-agent/humanlike-assistant-setup)**
-
 ## 在其他地方找到我
 
 - Instagram: [@linyunxi.ai](https://www.instagram.com/linyunxi.ai/)
